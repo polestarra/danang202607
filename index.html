@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>峴港越南行 🇻🇳 4 天 3 夜</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@400;600&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --teal: #0F766E;
+    --teal-pale: #CCFBF1;
+    --coral: #E11D48;
+    --coral-pale: #FFE4E6;
+    --sand: #FBBF24;
+    --sand-pale: #FEF3C7;
+    --pink: #EC4899;
+    --pink-pale: #FCE7F3;
+    --dark: #1C1C1E;
+    --muted: #6B6B6B;
+    --border: #E5E2DA;
+    --white: #FFFFFF;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'DM Sans', sans-serif;
+    background-color: #FDF7F0;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180' viewBox='0 0 180 180'%3E%3Cg opacity='0.06' fill='%230F766E'%3E%3C!-- lantern --%3E%3Cellipse cx='40' cy='40' rx='14' ry='18'/%3E%3Crect x='38' y='22' width='4' height='6'/%3E%3Crect x='38' y='58' width='4' height='8'/%3E%3Cellipse cx='40' cy='40' rx='10' ry='14' fill='%23FBF7F0' opacity='0.7'/%3E%3C!-- lantern 2 --%3E%3Cellipse cx='140' cy='140' rx='12' ry='15'/%3E%3Crect x='138' y='125' width='4' height='5'/%3E%3Crect x='138' y='154' width='4' height='6'/%3E%3Cellipse cx='140' cy='140' rx='8' ry='11' fill='%23FBF7F0' opacity='0.7'/%3E%3C!-- palm leaf --%3E%3Cpath d='M90 70 Q85 55 75 50 M90 70 Q88 55 92 45 M90 70 Q95 55 105 50 M90 80 Q70 75 60 80 M90 80 Q70 85 65 95 M90 80 Q110 75 120 80 M90 80 Q110 85 115 95' stroke='%230F766E' stroke-width='1.5' fill='none' stroke-linecap='round'/%3E%3Ccircle cx='90' cy='80' r='3'/%3E%3C/g%3E%3C/svg%3E");
+    background-attachment: fixed;
+    color: var(--dark);
+    min-height: 100vh;
+  }
+
+  .hero {
+    background: linear-gradient(135deg, #0F766E 0%, #EC4899 100%);
+    padding: 4rem 2rem 3rem;
+    position: relative;
+    overflow: hidden;
+  }
+  .hero::before {
+    content: '';
+    position: absolute;
+    top: -60px; right: -40px;
+    width: 260px; height: 260px;
+    border-radius: 50%;
+    background: rgba(255,255,255,0.08);
+  }
+  .hero::after {
+    content: '';
+    position: absolute;
+    bottom: -30px; left: 8%;
+    width: 140px; height: 140px;
+    border-radius: 50%;
+    background: rgba(255,255,255,0.05);
+  }
+  .hero-inner { max-width: 760px; margin: 0 auto; position: relative; z-index: 1; }
+  .hero-eyebrow { font-size: 11px; letter-spacing: 3px; text-transform: uppercase; color: rgba(255,255,255,0.75); margin-bottom: 1rem; font-weight: 500; }
+  .hero h1 { font-family: 'Noto Serif TC', serif; font-size: clamp(1.8rem, 4vw, 2.6rem); color: #fff; line-height: 1.15; margin-bottom: 4px; }
+  .hero h1 em { font-size: clamp(1.1rem, 2.5vw, 1.5rem); color: rgba(255,255,255,0.78); font-style: italic; display: block; margin-top: 4px; }
+  .hero-sub { font-size: 13px; color: rgba(255,255,255,0.7); margin-bottom: 1.5rem; font-weight: 300; }
+  .hero-tags { display: flex; gap: 8px; flex-wrap: wrap; }
+  .htag { background: rgba(255,255,255,0.13); border: 1px solid rgba(255,255,255,0.22); color: rgba(255,255,255,0.92); font-size: 11px; padding: 4px 12px; border-radius: 20px; font-weight: 300; }
+
+  .main { max-width: 760px; margin: 0 auto; padding: 2.5rem 1.5rem 4rem; }
+
+  .stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin-bottom: 2.5rem; }
+  .stat { background: var(--white); border: 1px solid var(--border); border-radius: 12px; padding: 1rem; text-align: center; }
+  .stat-label { font-size: 10px; text-transform: uppercase; letter-spacing: 1px; color: var(--muted); margin-bottom: 6px; }
+  .stat-val { font-size: 15px; font-weight: 500; }
+
+  .sec { display: flex; align-items: center; gap: 12px; margin-bottom: 1rem; margin-top: 2.5rem; }
+  .sec-label { font-size: 10px; letter-spacing: 2px; text-transform: uppercase; color: var(--muted); font-weight: 500; }
+  .sec-line { flex: 1; height: 1px; background: var(--border); }
+
+  .hotel-card { background: var(--white); border: 1px solid var(--border); border-radius: 14px; padding: 1.2rem 1.4rem; display: flex; gap: 14px; align-items: flex-start; margin-bottom: 10px; }
+  .hotel-ico { width: 46px; height: 46px; background: var(--teal-pale); border-radius: 10px; display: flex; align-items: center; justify-content: center; font-size: 22px; flex-shrink: 0; }
+  .hotel-name { font-size: 14px; font-weight: 500; margin-bottom: 3px; }
+  .hotel-desc { font-size: 12px; color: var(--muted); margin-bottom: 8px; }
+  .hotel-pills { display: flex; gap: 6px; flex-wrap: wrap; }
+  .hpill { background: var(--teal-pale); color: var(--teal); font-size: 11px; padding: 3px 10px; border-radius: 20px; }
+
+  .tab-nav { display: flex; gap: 6px; overflow-x: auto; scrollbar-width: none; }
+  .tab-nav::-webkit-scrollbar { display: none; }
+  .tab-btn { flex-shrink: 0; border: 1px solid var(--border); background: #EDEBE5; border-radius: 12px 12px 0 0; padding: 10px 16px; cursor: pointer; font-family: 'DM Sans', sans-serif; font-size: 12px; color: var(--muted); font-weight: 400; transition: all 0.18s; border-bottom: none; position: relative; bottom: -1px; }
+  .tab-btn.active { background: var(--white); color: var(--dark); font-weight: 500; border-bottom-color: var(--white); z-index: 1; }
+  .tb-day { font-size: 10px; display: block; color: var(--muted); margin-bottom: 1px; }
+  .tab-btn.active .tb-day { color: var(--teal); }
+  .tab-panel-wrap { background: var(--white); border: 1px solid var(--border); border-radius: 0 12px 12px 12px; overflow: hidden; }
+  .tab-panel { display: none; }
+  .tab-panel.active { display: block; }
+  .tab-header { display: flex; align-items: center; gap: 14px; padding: 1rem 1.4rem; border-bottom: 1px solid var(--border); }
+  .day-num { width: 38px; height: 38px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 12px; font-weight: 500; flex-shrink: 0; }
+  .day-title { font-size: 14px; font-weight: 500; }
+  .day-date { font-size: 11px; color: var(--muted); margin-top: 2px; }
+
+  .stop { display: flex; gap: 12px; padding: 11px 1.4rem; align-items: flex-start; }
+  .stop:not(:last-child) { border-bottom: 1px solid #F5F3EE; }
+  .stop-time { font-size: 10px; color: var(--muted); width: 50px; flex-shrink: 0; padding-top: 3px; font-weight: 500; }
+  .stop-dot { width: 8px; height: 8px; border-radius: 50%; flex-shrink: 0; margin-top: 4px; }
+  .stop-title { font-size: 13px; font-weight: 500; }
+  .stop-desc { font-size: 12px; color: var(--muted); margin-top: 2px; line-height: 1.5; }
+  .stop-tag { margin-left: auto; font-size: 10px; padding: 2px 9px; border-radius: 20px; white-space: nowrap; flex-shrink: 0; font-weight: 500; }
+  .t-food { background: var(--sand-pale); color: #92400E; }
+  .t-culture { background: var(--teal-pale); color: var(--teal); }
+  .t-activity { background: var(--coral-pale); color: var(--coral); }
+  .t-hotel { background: #DBEAFE; color: #1E40AF; }
+  .t-flight { background: #F3F4F6; color: #374151; }
+  .t-spa { background: var(--pink-pale); color: #BE185D; }
+  .t-drink { background: #EDE9FE; color: #6D28D9; }
+  .t-market { background: var(--pink-pale); color: #9D174D; }
+  .map-link { display: inline-block; margin-left: 6px; font-size: 10px; background: var(--teal-pale); color: var(--teal); padding: 2px 7px; border-radius: 10px; text-decoration: none; vertical-align: middle; }
+
+  .tip-box { border-radius: 12px; padding: 1.1rem 1.4rem; margin-bottom: 10px; border: 1px solid #FDE68A; background: var(--sand-pale); }
+  .tip-title { font-size: 12px; font-weight: 500; margin-bottom: 8px; color: #92400E; }
+  .tip-box ul { margin-left: 16px; }
+  .tip-box li { font-size: 12px; line-height: 1.9; color: #78350F; }
+
+  .footer { text-align: center; padding: 2rem; font-size: 11px; color: var(--muted); border-top: 1px solid var(--border); }
+
+  @keyframes fadeUp { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: translateY(0); } }
+  .main > * { animation: fadeUp 0.5s ease both; }
+  .main > *:nth-child(1) { animation-delay: 0.05s; }
+  .main > *:nth-child(2) { animation-delay: 0.10s; }
+  .main > *:nth-child(3) { animation-delay: 0.15s; }
+  .main > *:nth-child(4) { animation-delay: 0.20s; }
+
+  @media (max-width: 520px) {
+    .stats { grid-template-columns: repeat(2, 1fr); }
+  }
+</style>
+</head>
+<body>
+
+<div class="hero">
+  <div class="hero-inner">
+    <div class="hero-eyebrow">Da Nang · Vietnam 🇻🇳</div>
+    <h1>峴港越南行 🇻🇳<em>4 天 3 夜</em></h1>
+    <div class="hero-sub">巴拿山童話 · 會安燈籠夜 · 越式 SPA · 洲際奢華</div>
+    <div class="hero-tags">
+      <span class="htag">7/3 – 7/6</span>
+      <span class="htag">🇻🇳 越南</span>
+    </div>
+  </div>
+</div>
+
+<div class="main">
+
+  <div class="stats">
+    <div class="stat"><div class="stat-label">出發</div><div class="stat-val">7/3 五</div></div>
+    <div class="stat"><div class="stat-label">回程</div><div class="stat-val">7/6 一</div></div>
+    <div class="stat"><div class="stat-label">住宿</div><div class="stat-val">3 晚</div></div>
+    <div class="stat"><div class="stat-label">天數</div><div class="stat-val">4 天</div></div>
+  </div>
+
+  <div class="sec"><span class="sec-label">航班資訊</span><span class="sec-line"></span></div>
+
+  <div class="hotel-card" style="background:#fff">
+    <div class="hotel-ico" style="background:#FFE4E6;color:#E11D48">✈</div>
+    <div style="flex:1">
+      <div class="hotel-name">去程｜TPE → DAD（峴港）</div>
+      <div class="hotel-desc">2026/7/3（五）17:15 → 18:55 · 台灣虎航 IT551</div>
+      <div class="hotel-pills"><span class="hpill" style="background:#FFE4E6;color:#E11D48">座位 6D</span><span class="hpill" style="background:#FFE4E6;color:#E11D48">20kg 託運</span></div>
+    </div>
+  </div>
+  <div class="hotel-card" style="background:#fff">
+    <div class="hotel-ico" style="background:#FCE7F3;color:#BE185D">✈</div>
+    <div style="flex:1">
+      <div class="hotel-name">回程｜DAD → TPE</div>
+      <div class="hotel-desc">2026/7/6（一）19:00 → 22:40 · 台灣虎航 IT552</div>
+      <div class="hotel-pills"><span class="hpill" style="background:#FCE7F3;color:#BE185D">座位 6D</span><span class="hpill" style="background:#FCE7F3;color:#BE185D">20kg 託運</span></div>
+    </div>
+  </div>
+
+  <div class="sec"><span class="sec-label">住宿安排</span><span class="sec-line"></span></div>
+
+  <div class="hotel-card">
+    <div class="hotel-ico">🍸</div>
+    <div>
+      <div class="hotel-name">D1｜峴港瀚江萬怡酒店 <a href="https://maps.google.com/?q=Courtyard+by+Marriott+Danang+Han+River" target="_blank" class="map-link">📍 地圖</a></div>
+      <div class="hotel-desc">Courtyard by Marriott Danang Han River · 漢江畔 · Marriott 集團</div>
+      <div class="hotel-pills"><span class="hpill">7/3 入住</span><span class="hpill">7/4 退房</span><span class="hpill">1 晚</span></div>
+    </div>
+  </div>
+  <div class="hotel-card">
+    <div class="hotel-ico">🏮</div>
+    <div>
+      <div class="hotel-name">D2｜Moire Hoi An, Vignette Collection <a href="https://maps.google.com/?q=Moire+Hoi+An+Vignette+Collection" target="_blank" class="map-link">📍 地圖</a></div>
+      <div class="hotel-desc">XUYEN TRUNG BLOCK CAM NAM HOI AN · 豪華雙床房 + 加床</div>
+      <div class="hotel-pills"><span class="hpill">7/4 入住</span><span class="hpill">7/5 退房</span><span class="hpill">含早餐</span><span class="hpill">🎂 慶生</span></div>
+    </div>
+  </div>
+  <div class="hotel-card">
+    <div class="hotel-ico">🌅</div>
+    <div>
+      <div class="hotel-name">D3｜InterContinental Danang Sun Peninsula Resort <a href="https://maps.google.com/?q=InterContinental+Danang+Sun+Peninsula+Resort" target="_blank" class="map-link">📍 地圖</a></div>
+      <div class="hotel-desc">Bai Bac Marine Ecology, Son Tra Ward, Danang · 1 King Resort Classic Ocean View</div>
+      <div class="hotel-pills"><span class="hpill">7/5 入住</span><span class="hpill">7/6 退房</span><span class="hpill">IHG Silver Elite</span><span class="hpill">海景房</span></div>
+    </div>
+  </div>
+
+  <div class="sec"><span class="sec-label">每日行程</span><span class="sec-line"></span></div>
+
+  <div class="tab-nav">
+    <button class="tab-btn active" onclick="switchTab(1)"><span class="tb-day">7/3 五</span>D1 微醺</button>
+    <button class="tab-btn" onclick="switchTab(2)"><span class="tb-day">7/4 六</span>D2 巴拿山</button>
+    <button class="tab-btn" onclick="switchTab(3)"><span class="tb-day">7/5 日</span>D3 洲際</button>
+    <button class="tab-btn" onclick="switchTab(4)"><span class="tb-day">7/6 一</span>D4 回程</button>
+  </div>
+
+  <div class="tab-panel-wrap">
+
+    <!-- D1 -->
+    <div class="tab-panel active" id="tab1">
+      <div class="tab-header">
+        <div class="day-num" style="background:#EDE9FE;color:#6D28D9">D1</div>
+        <div><div class="day-title">抵達峴港 · 微醺之夜</div><div class="day-date">7月3日（五）· 晚間抵達</div></div>
+      </div>
+      <div class="stop"><span class="stop-time">晚上</span><span class="stop-dot" style="background:#9CA3AF"></span><div><div class="stop-title">抵達峴港機場（18:55）<a href="https://maps.google.com/?q=Da+Nang+International+Airport" target="_blank" class="map-link">📍 地圖</a></div><div class="stop-desc">IT551 班機 · 搭車前往市區飯店，車程約 15–20 分鐘</div></div><span class="stop-tag t-flight">航班</span></div>
+      <div class="stop"><span class="stop-time">入住</span><span class="stop-dot" style="background:#1E40AF"></span><div><div class="stop-title">峴港瀚江萬怡酒店 Check-in <a href="https://maps.google.com/?q=Courtyard+by+Marriott+Danang+Han+River" target="_blank" class="map-link">📍 地圖</a></div><div class="stop-desc">Courtyard by Marriott Danang Han River，辦理入住、放下行李</div></div><span class="stop-tag t-hotel">住宿</span></div>
+      <div class="stop"><span class="stop-time">宵夜</span><span class="stop-dot" style="background:#6D28D9"></span><div><div class="stop-title">SKY36 高空酒吧 <a href="https://maps.google.com/?q=Sky36+Bar+Danang" target="_blank" class="map-link">📍 地圖</a></div><div class="stop-desc">飯店頂樓夜店酒吧，點杯調酒看漢江夜景 🍸 拋下日常的繁瑣，宣告美好假期正式開始！</div></div><span class="stop-tag t-drink">小酌</span></div>
+    </div>
+
+    <!-- D2 -->
+    <div class="tab-panel" id="tab2">
+      <div class="tab-header">
+        <div class="day-num" style="background:#FFE4E6;color:#E11D48">D2</div>
+        <div><div class="day-title">巴拿山童話 · 會安浪漫夜</div><div class="day-date">7月4日（六）· 包車日</div></div>
+      </div>
+      <div class="stop"><span class="stop-time">08:30</span><span class="stop-dot" style="background:#9CA3AF"></span><div><div class="stop-title">飯店出發 · 前往巴拿山</div><div class="stop-desc">司機接送，車程約 1 小時。包車今天會在各景點門口等候，省力又方便</div></div><span class="stop-tag t-flight">交通</span></div>
+      <div class="stop"><span class="stop-time">09:30</span><span class="stop-dot" style="background:#0F766E"></span><div><div class="stop-title">巴拿山 + 黃金佛手橋 <a href="https://maps.google.com/?q=Ba+Na+Hills+Golden+Bridge" target="_blank" class="map-link">📍 地圖</a></div><div class="stop-desc">搭世界最長高空纜車直達山頂。趁上午人潮少先去黃金佛手橋拍大片 📸</div></div><span class="stop-tag t-activity">體驗</span></div>
+      <div class="stop"><span class="stop-time">12:00</span><span class="stop-dot" style="background:#92400E"></span><div><div class="stop-title">法國村 · 歐式自助午餐 <a href="https://maps.google.com/?q=Ba+Na+Hills+French+Village" target="_blank" class="map-link">📍 地圖</a></div><div class="stop-desc">漫步充滿歐洲風情的法國村，享用歐式自助餐或窯烤披薩，也可去玩刺激的過山車</div></div><span class="stop-tag t-food">美食</span></div>
+      <div class="stop"><span class="stop-time">15:00</span><span class="stop-dot" style="background:#9CA3AF"></span><div><div class="stop-title">搭纜車下山 → 前往會安</div><div class="stop-desc">司機接送前往會安，車程約 1 小時，剛好在車上睡個美容覺 💤</div></div><span class="stop-tag t-flight">交通</span></div>
+      <div class="stop"><span class="stop-time">17:00</span><span class="stop-dot" style="background:#0F766E"></span><div><div class="stop-title">會安古鎮漫步 <a href="https://maps.google.com/?q=Hoi+An+Ancient+Town" target="_blank" class="map-link">📍 地圖</a></div><div class="stop-desc">夕陽西下沒那麼熱，慢慢逛古鎮街道感受越式風情</div></div><span class="stop-tag t-culture">文化</span></div>
+      <div class="stop"><span class="stop-time">晚餐</span><span class="stop-dot" style="background:#92400E"></span><div><div class="stop-title">河畔餐廳 · 道地越菜 <a href="https://maps.google.com/?q=restaurant+Hoi+An+riverside" target="_blank" class="map-link">📍 地圖</a></div><div class="stop-desc">古鎮內河畔餐廳，必嚐白玫瑰（Banh Bao Vac）與高樓麵（Cao Lau）</div></div><span class="stop-tag t-food">美食</span></div>
+      <div class="stop"><span class="stop-time">夜遊</span><span class="stop-dot" style="background:#E11D48"></span><div><div class="stop-title">秋盆河手搖船 + 放水燈 <a href="https://maps.google.com/?q=Thu+Bon+River+Hoi+An" target="_blank" class="map-link">📍 地圖</a></div><div class="stop-desc">天黑後整座古鎮點亮燈籠，氣氛超級迷幻 🏮 和姊妹一起搭手搖船、放水燈許願</div></div><span class="stop-tag t-activity">體驗</span></div>
+      <div class="stop"><span class="stop-time">入住</span><span class="stop-dot" style="background:#1E40AF"></span><div><div class="stop-title">會安渡假村 Check-in</div><div class="stop-desc">入住會安附近渡假村，沉浸在燈籠之城的氛圍裡</div></div><span class="stop-tag t-hotel">住宿</span></div>
+    </div>
+
+    <!-- D3 -->
+    <div class="tab-panel" id="tab3">
+      <div class="tab-header">
+        <div class="day-num" style="background:#FCE7F3;color:#BE185D">D3</div>
+        <div><div class="day-title">越式洗頭 · 極致奢華洲際</div><div class="day-date">7月5日（日）· 慵懶享受日</div></div>
+      </div>
+      <div class="stop"><span class="stop-time">早午</span><span class="stop-dot" style="background:#92400E"></span><div><div class="stop-title">睡到自然醒 · 慵懶早午餐</div><div class="stop-desc">會安渡假村內或附近找間網美咖啡館，悠閒享用早午餐 ☕</div></div><span class="stop-tag t-food">美食</span></div>
+      <div class="stop"><span class="stop-time">中午</span><span class="stop-dot" style="background:#9CA3AF"></span><div><div class="stop-title">返回峴港市區</div><div class="stop-desc">車程約 45 分鐘</div></div><span class="stop-tag t-flight">交通</span></div>
+      <div class="stop"><span class="stop-time">13:00</span><span class="stop-dot" style="background:#BE185D"></span><div><div class="stop-title">越式洗頭 / SPA <a href="https://maps.google.com/?q=Vietnamese+head+spa+Danang" target="_blank" class="map-link">📍 地圖</a></div><div class="stop-desc">入住洲際前先享受越式洗頭！包含洗臉、小黃瓜敷臉、肩頸按摩與洗髮，香噴噴容光煥發地準備去住頂級飯店 ✨</div></div><span class="stop-tag t-spa">美容</span></div>
+      <div class="stop"><span class="stop-time">15:00</span><span class="stop-dot" style="background:#0F766E"></span><div><div class="stop-title">入住太陽半島洲際度假酒店 <a href="https://maps.google.com/?q=InterContinental+Danang+Sun+Peninsula+Resort" target="_blank" class="map-link">📍 地圖</a></div><div class="stop-desc">前往隱密絕美的茶山半島。辦理入住時出示 IHG 金卡，看看是否有驚喜禮遇 🎁</div></div><span class="stop-tag t-hotel">住宿</span></div>
+      <div class="stop"><span class="stop-time">下午</span><span class="stop-dot" style="background:#0F766E"></span><div><div class="stop-title">無邊際泳池 + 斗笠包廂下午茶</div><div class="stop-desc">完全不要排行程！換上最美的泳裝去無邊際泳池拍照，或預約標誌性的斗笠包廂喝下午茶 ☕📸</div></div><span class="stop-tag t-activity">體驗</span></div>
+      <div class="stop"><span class="stop-time">晚餐</span><span class="stop-dot" style="background:#92400E"></span><div><div class="stop-title">洲際飯店內晚餐</div><div class="stop-desc">直接在洲際飯店內享用，度過最高級的美好夜晚 🥂</div></div><span class="stop-tag t-food">美食</span></div>
+    </div>
+
+    <!-- D4 -->
+    <div class="tab-panel" id="tab4">
+      <div class="tab-header">
+        <div class="day-num" style="background:#FEF3C7;color:#92400E">D4</div>
+        <div><div class="day-title">把握度假時光 · 優雅滿載而歸</div><div class="day-date">7月6日（一）· 返程日</div></div>
+      </div>
+      <div class="stop"><span class="stop-time">早上</span><span class="stop-dot" style="background:#92400E"></span><div><div class="stop-title">洲際豐盛自助早餐</div><div class="stop-desc">悠哉享用超豐盛自助早餐，把每一分錢的價值都享受夠本 🍳</div></div><span class="stop-tag t-food">美食</span></div>
+      <div class="stop"><span class="stop-time">上午</span><span class="stop-dot" style="background:#0F766E"></span><div><div class="stop-title">私人沙灘漫步</div><div class="stop-desc">最後享受洲際的私人海灘，散步、拍照、感受最後的度假氛圍</div></div><span class="stop-tag t-activity">放鬆</span></div>
+      <div class="stop"><span class="stop-time">中午</span><span class="stop-dot" style="background:#1E40AF"></span><div><div class="stop-title">12:00 退房 · 16:30 出發機場 <a href="https://maps.google.com/?q=Da+Nang+International+Airport" target="_blank" class="map-link">📍 地圖</a></div><div class="stop-desc">中午退房可寄放行李，下午回飯店取行李前往峴港機場，車程約 40 分鐘</div></div><span class="stop-tag t-hotel">住宿</span></div>
+      <div class="stop"><span class="stop-time">回程</span><span class="stop-dot" style="background:#9CA3AF"></span><div><div class="stop-title">19:00 起飛 → 22:40 抵達桃園</div><div class="stop-desc">IT552 · 座位 6D · 帶著滿滿的美照與美好回憶回歸現實生活 ✈️💕</div></div><span class="stop-tag t-flight">航班</span></div>
+    </div>
+
+  </div>
+
+  <div class="sec" style="margin-top:2.5rem"><span class="sec-label">注意事項</span><span class="sec-line"></span></div>
+
+  <div class="tip-box">
+    <div class="tip-title">💡 行程小提示</div>
+    <ul>
+      <li>D2 包車強烈建議！司機會在各景點門口等，輕鬆很多，巴拿山 + 會安一日 OK</li>
+      <li>巴拿山黃金佛手橋上午人最少，建議早點抵達搶拍照位置</li>
+      <li>會安古鎮燈籠晚上才亮，建議傍晚抵達等天黑</li>
+      <li>洲際入住記得出示 IHG 金卡爭取會員禮遇</li>
+      <li>越式洗頭建議提前預約熱門店家如 PEACE SPA、An's Spa</li>
+    </ul>
+  </div>
+
+  <div class="tip-box" style="background:#FCE7F3;border-color:#F9C0D4">
+    <div class="tip-title" style="color:#BE185D">👗 穿搭建議</div>
+    <ul style="margin-left:16px">
+      <li style="color:#9D174D">D1 微醺夜：洋裝＋小高跟，配合 SKY36 高空酒吧氛圍</li>
+      <li style="color:#9D174D">D2 巴拿山＋會安：休閒洋裝＋平底鞋，方便走動但也能拍照</li>
+      <li style="color:#9D174D">D3 洲際：必備泳裝、絲質長裙拍無邊際泳池</li>
+      <li style="color:#9D174D">越南 7 月偏熱（30–33°C），多帶輕薄透氣衣物，巴拿山山頂稍涼，備件薄外套</li>
+    </ul>
+  </div>
+
+</div>
+
+<div class="footer">峴港越南行 🇻🇳 · 7/3–7/6 · Da Nang Vietnam</div>
+
+<script>
+function switchTab(n) {
+  document.querySelectorAll('.tab-btn').forEach((b,i) => b.classList.toggle('active', i===n-1));
+  document.querySelectorAll('.tab-panel').forEach((p,i) => p.classList.toggle('active', i===n-1));
+}
+</script>
+</body>
+</html>
